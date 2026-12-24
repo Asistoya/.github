@@ -36,7 +36,6 @@ AsistoYA reúne en un solo lugar la administración del colegio, el trabajo acad
 
 - **AsistoYA**: la plataforma para colegios, en la web y en el teléfono.
 - **AsistoYA Local**: el panel instalado en una computadora del colegio.
-- **AsistoYA Empresas**: control de asistencia para empresas.
 
 ## Tecnología
 
