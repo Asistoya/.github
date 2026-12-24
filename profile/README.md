@@ -1,106 +1,49 @@
-<div align="center">
+<p align="center">
+  <img src="https://avatars.githubusercontent.com/u/266749649?v=4" width="110" alt="AsistoYA" />
+</p>
 
-<img src="https://avatars.githubusercontent.com/u/266749649?v=4" width="120" style="border-radius: 50%;" alt="Asistoya Logo"/>
+<h1 align="center">AsistoYA</h1>
 
-# Asistoya
+<p align="center">
+  <strong>Plataforma administrativa y académica para colegios</strong><br />
+  República Dominicana y Latinoamérica
+</p>
 
-**Plataforma SaaS de gestión escolar inteligente**
-
-[![Estado](https://img.shields.io/badge/Estado-En%20Desarrollo-yellow?style=for-the-badge)](https://github.com/Asistoya)
-[![Plataforma](https://img.shields.io/badge/Plataforma-Web%20%7C%20Mobile-blue?style=for-the-badge)](https://github.com/Asistoya)
-[![País](https://img.shields.io/badge/País-República%20Dominicana-green?style=for-the-badge)](https://github.com/Asistoya)
-
-</div>
-
----
-
-## ¿Qué es Asistoya?
-
-**Asistoya** es una plataforma SaaS diseñada para digitalizar y optimizar la gestión de instituciones educativas en República Dominicana y Latinoamérica. Centraliza la administración escolar, asistencia, comunicación y seguimiento académico en un solo lugar.
+<p align="center">
+  <a href="https://asistoya.com">asistoya.com</a> ·
+  <a href="mailto:contacto@asistoya.com">contacto@asistoya.com</a>
+</p>
 
 ---
 
-## ✨ Características principales
+AsistoYA reúne en un solo lugar la administración del colegio, el trabajo académico y la comunicación con las familias. Dirección, profesores, estudiantes y familias usan la misma plataforma desde la web, Android y iPhone.
 
-| Módulo | Descripción |
-|---|---|
-|  **Panel Admin** | Gestión completa de la institución, usuarios y configuraciones |
-|  **Panel Docente** | Control de asistencia, calificaciones y comunicación |
-| **Panel de Padres** | Seguimiento en tiempo real del progreso de los hijos |
-|  **Reconocimiento Facial** | Registro de asistencia automatizado mediante IA |
-|  **App Móvil** | Disponible para Android via Play Store (Kotlin) |
-|  **PWA** | Acceso desde cualquier dispositivo sin instalación |
+## Qué incluye
 
----
+| Área | Para qué sirve |
+| --- | --- |
+| **Admisiones y cobros** | Solicitudes, matrícula, cuotas, facturación y contabilidad |
+| **Académico** | Materias, horarios, tareas, exámenes, notas y boletines |
+| **Asistencia** | Entrada y salida en tiempo real, con terminales o tarjetas de acceso, y aviso a la familia |
+| **Familias** | Notas, tareas, horarios, comunicados y asistencia de cada hijo en una sola cuenta |
+| **Profesores** | Pasar lista, calificar, asignar tareas y escribir a las familias |
+| **Estudiantes** | Sus cursos, sus pendientes y la nota que necesitan para aprobar |
+| **Dirección** | Reportes, comunicados, permisos y todas las sedes en un panel |
+| **Vida escolar** | Biblioteca, transporte, comedor, eventos y graduación |
+| **Equipo y oficina** | Personal, permisos, documentos, aprobaciones y firma electrónica |
 
-## 🛠️ Stack Tecnológico
+## Productos
 
-<div align="center">
+- **AsistoYA**: la plataforma para colegios, en la web y en el teléfono.
+- **AsistoYA Local**: el panel instalado en una computadora del colegio.
+- **AsistoYA Empresas**: control de asistencia para empresas.
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Appwrite](https://img.shields.io/badge/Appwrite-F02E65?style=for-the-badge&logo=appwrite&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+## Tecnología
 
-</div>
-
----
-
-## 📂 Nuestros Proyectos
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🌐 asistoya-web</h3>
-      <div align="center">
-        <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white"/>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-        <img src="https://img.shields.io/badge/Estado-En%20Desarrollo-yellow?style=flat-square"/>
-      </div>
-      <br/>
-      <p align="center">Panel web principal de Asistoya. Incluye dashboards para administradores, docentes y padres de familia con gestión completa de la institución educativa.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">📱 asistoya-mobile</h3>
-      <div align="center">
-        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Estado-En%20Desarrollo-yellow?style=flat-square"/>
-      </div>
-      <br/>
-      <p align="center">App móvil nativa para Android. Permite a padres y docentes consultar asistencia, calificaciones y recibir notificaciones en tiempo real.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🏢 asistoya-empresas</h3>
-      <div align="center">
-        <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white"/>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-        <img src="https://img.shields.io/badge/Estado-En%20Desarrollo-yellow?style=flat-square"/>
-      </div>
-      <br/>
-      <p align="center">Panel SaaS para empresas. Gestión multi-sede, reportes avanzados y administración centralizada.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">💼 asistoya-empresas-mobile</h3>
-      <div align="center">
-        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Estado-En%20Desarrollo-yellow?style=flat-square"/>
-      </div>
-      <br/>
-      <p align="center">App móvil para el ecosistema empresarial de Asistoya. Acceso rápido a métricas, empleados y gestión operativa desde el móvil.</p>
-    </td>
-  </tr>
-</table>
+React, TypeScript, Capacitor, Appwrite, Odoo y Oracle Cloud.
 
 ---
 
-<div align="center">
-
-*Transformando la educación, una escuela a la vez. 🇩🇴*
-
-</div>
+<p align="center">
+  <a href="https://asistoya.com">Conocer AsistoYA</a>
+</p>
